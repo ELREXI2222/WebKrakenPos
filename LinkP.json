@@ -1,6 +1,6 @@
 {
   "price": "Precio según tu país",
   "currency": "",
-  "paymentLink": "https://sites.google.com/view/kratopos/buy-now",
-  "fallbackLink": "https://sites.google.com/view/kratopos/buy-now"
+  "paymentLink": "https://krato-pos.netlify.app/",
+  "fallbackLink": "https://krato-pos.netlify.app/"
 }
